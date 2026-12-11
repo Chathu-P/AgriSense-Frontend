@@ -1,0 +1,142 @@
+% ============================================================
+% Section 4: Project Plan
+% Align the plan with the methodology and approved academic calendar.
+% ============================================================
+
+\clearpage
+\section{Project Plan}
+
+This chapter presents the proposed project plan for the development of the IoT-enabled XAI system for early DFU risk prediction. The project timeline is aligned with the Design Science Research (DSR) methodology and the research objectives defined in the previous chapter.
+
+\begin{table}[H]
+\centering
+\caption{Proposed Project Timeline}
+\label{tab:timeline}
+\renewcommand{\arraystretch}{1.3}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|p{4.5cm}|*{16}{c|}}
+\hline
+
+\multicolumn{2}{|c|}{\textbf{Research Activity / Milestone}}
+& \textbf{May}
+& \textbf{Jun}
+& \textbf{Jul}
+& \textbf{Aug}
+& \textbf{Sep}
+& \textbf{Oct}
+& \textbf{Nov}
+& \textbf{Dec}
+& \textbf{Jan}
+& \textbf{Feb}
+& \textbf{Mar}
+& \textbf{Apr}
+& \textbf{May}
+& \textbf{Jun}
+& \textbf{Jul}
+& \textbf{Aug} \\
+
+\multicolumn{2}{|c|}{}
+&2026&2026&2026&2026&2026&2026&2026&2026
+&2027&2027&2027&2027&2027&2027&2027&2027\\
+
+\hline
+
+\multicolumn{2}{|l|}{\textbf{Proposal Preparation}}
+&X&X&X&&&&&&&&&&&&&\\
+\hline
+
+\multicolumn{2}{|l|}{\textbf{Literature Review}}
+&X&X&X&X&X&X&X&X&X&X&X&X&X&X&X&X\\
+\hline
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\multirow{6}{*}{\textbf{Objective 1}}
+&Systematic Literature Review
+&&&&X&X&X&&&&&&&&&&\\
+\cline{2-18}
+
+&Requirements Analysis
+&&&&&X&X&&&&&&&&&&\\
+\cline{2-18}
+
+&IoT System Architecture Design
+&&&&&&X&X&X&&&&&&&&\\
+\cline{2-18}
+
+&Thermal Camera Integration
+&&&&&&&X&X&X&&&&&&&\\
+\cline{2-18}
+
+&Clinical Data Collection Module
+&&&&&&&&X&X&X&&&&&&\\
+\cline{2-18}
+
+&Thermal Image Acquisition
+&&&&&&&&&X&X&X&&&&&\\
+\hline
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\multirow{6}{*}{\textbf{Objective 2}}
+&Thermal Image Preprocessing
+&&&&&&&&&X&X&X&&&&&\\
+\cline{2-18}
+
+&Clinical Data Preprocessing
+&&&&&&&&&X&X&X&&&&&\\
+\cline{2-18}
+
+&Feature Extraction
+&&&&&&&&&&X&X&X&&&&\\
+\cline{2-18}
+
+&Machine Learning Model Development
+&&&&&&&&&&X&X&X&X&&&\\
+\cline{2-18}
+
+&Explainable AI Model Integration
+&&&&&&&&&&&X&X&X&&&\\
+\cline{2-18}
+
+&Model Training and Validation
+&&&&&&&&&&&X&X&X&X&&\\
+\hline
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\multirow{6}{*}{\textbf{Objective 3}}
+&IoT--AI System Integration
+&&&&&&&&&&&&X&X&&&\\
+\cline{2-18}
+
+&Edge Deployment (Raspberry Pi)
+&&&&&&&&&&&&&X&X&&\\
+\cline{2-18}
+
+&System Testing
+&&&&&&&&&&&&&&X&X&\\
+\cline{2-18}
+
+&Performance Evaluation
+&&&&&&&&&&&&&&X&X&\\
+\cline{2-18}
+
+&Result Analysis
+&&&&&&&&&&&&&&&X&X\\
+\cline{2-18}
+
+&Final Integrated Prototype
+&&&&&&&&&&&&&&&&X\\
+\hline
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\multicolumn{2}{|l|}{\textbf{Thesis Writing}}
+&&&&&&&&&&&&&X&X&X&X\\
+\hline
+
+\multicolumn{2}{|l|}{\textbf{Documentation}}
+&X&X&X&X&X&X&X&X&X&X&X&X&X&X&X&X\\
+\hline
+
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,9 @@
+{
+  "sdk": {
+    "rollForward": "major",
+    "allowPrerelease": true
+  },
+  "runtimeOptions": {
+    "rollForward": "Major"
+  }
+}
